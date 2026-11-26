@@ -1,0 +1,16 @@
+# Datasets volumineux
+data/raw/
+data/processed/
+
+# Logs
+logs/
+
+# Anciennes versions et debug
+archive/
+README_old.md
+
+# Fichiers temporaires
+*.tmp
+*.log
+.Rhistory
+.RData
